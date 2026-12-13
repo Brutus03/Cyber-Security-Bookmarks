@@ -115,6 +115,7 @@
 | Network | [Speedtest](https://www.speedtest.net/) |
 | Network | [WiGLE](https://www.wigle.net/) |
 | OSINT | [Epieos](https://epieos.com/) |
+| OSINT | [UserSearch](https://usersearch.com/) — Username, email and phone research with integrated premium data. Some username checks need no account; full access requires an account and premium data is paid. |
 | OSINT | [Search GitHub User Info](https://braingainsoft.com/gh/index.html) |
 | OSINT | [Intelius](https://www.intelius.com/) |
 | OSINT | [NameCheckup](https://namecheckup.com/) |
