@@ -115,6 +115,7 @@
 | Network | [Speedtest](https://www.speedtest.net/) |
 | Network | [WiGLE](https://www.wigle.net/) |
 | OSINT | [Epieos](https://epieos.com/) |
+| OSINT | [UserSearch](https://usersearch.com/) |
 | OSINT | [Search GitHub User Info](https://braingainsoft.com/gh/index.html) |
 | OSINT | [Intelius](https://www.intelius.com/) |
 | OSINT | [NameCheckup](https://namecheckup.com/) |
